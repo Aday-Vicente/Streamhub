@@ -1,0 +1,140 @@
+{
+  "es": {
+    "nav": {
+      "home": "Inicio",
+      "catalog": "Catálogo",
+      "pricing": "Precios",
+      "login": "Iniciar sesión",
+      "subscribe": "Suscribirse"
+    },
+    "home": {
+      "hero_title": "Todo el entretenimiento en un solo lugar",
+      "hero_subtitle": "Películas, series y videojuegos ilimitados. Cancela cuando quieras.",
+      "cta": "Empezar ahora",
+      "featured": "Destacados",
+      "movies": "Películas",
+      "series": "Series",
+      "games": "Videojuegos",
+      "see_all": "Ver todo"
+    },
+    "catalog": {
+      "title": "Catálogo completo",
+      "filter_all": "Todo",
+      "filter_movies": "Películas",
+      "filter_series": "Series",
+      "filter_games": "Juegos",
+      "search_placeholder": "Buscar títulos...",
+      "no_results": "No se encontraron resultados",
+      "rating": "Valoración",
+      "year": "Año",
+      "seasons": "Temporadas",
+      "platform": "Plataformas"
+    },
+    "pricing": {
+      "title": "Elige tu plan",
+      "subtitle": "Disfruta sin límites. Cancela en cualquier momento.",
+      "monthly": "al mes",
+      "basic": "Básico",
+      "standard": "Estándar",
+      "premium": "Premium",
+      "features_basic": ["1 dispositivo", "HD disponible", "Catálogo completo", "Sin anuncios"],
+      "features_standard": ["2 dispositivos", "Full HD", "Catálogo completo", "Descargas offline", "Sin anuncios"],
+      "features_premium": ["4 dispositivos", "4K Ultra HD", "Catálogo completo + exclusivos", "Descargas offline", "Sin anuncios", "Acceso anticipado"],
+      "select": "Seleccionar plan",
+      "popular": "Más popular"
+    },
+    "payment": {
+      "title": "Completar suscripción",
+      "plan": "Plan seleccionado",
+      "card_number": "Número de tarjeta",
+      "expiry": "Caducidad",
+      "cvc": "CVC",
+      "name": "Nombre en la tarjeta",
+      "pay": "Pagar ahora",
+      "cancel": "Cancelar",
+      "success": "¡Suscripción activada con éxito!",
+      "success_msg": "Bienvenido a StreamHub. Ya puedes disfrutar de todo el contenido.",
+      "close": "Cerrar"
+    },
+    "footer": {
+      "rights": "Todos los derechos reservados.",
+      "about": "Acerca de",
+      "contact": "Contacto",
+      "terms": "Términos",
+      "privacy": "Privacidad"
+    },
+    "theme": {
+      "light": "Modo claro",
+      "dark": "Modo oscuro"
+    }
+  },
+  "en": {
+    "nav": {
+      "home": "Home",
+      "catalog": "Catalog",
+      "pricing": "Pricing",
+      "login": "Log in",
+      "subscribe": "Subscribe"
+    },
+    "home": {
+      "hero_title": "All entertainment in one place",
+      "hero_subtitle": "Unlimited movies, series and video games. Cancel anytime.",
+      "cta": "Get started",
+      "featured": "Featured",
+      "movies": "Movies",
+      "series": "Series",
+      "games": "Video Games",
+      "see_all": "See all"
+    },
+    "catalog": {
+      "title": "Full Catalog",
+      "filter_all": "All",
+      "filter_movies": "Movies",
+      "filter_series": "Series",
+      "filter_games": "Games",
+      "search_placeholder": "Search titles...",
+      "no_results": "No results found",
+      "rating": "Rating",
+      "year": "Year",
+      "seasons": "Seasons",
+      "platform": "Platforms"
+    },
+    "pricing": {
+      "title": "Choose your plan",
+      "subtitle": "Enjoy without limits. Cancel anytime.",
+      "monthly": "per month",
+      "basic": "Basic",
+      "standard": "Standard",
+      "premium": "Premium",
+      "features_basic": ["1 device", "HD available", "Full catalog", "No ads"],
+      "features_standard": ["2 devices", "Full HD", "Full catalog", "Offline downloads", "No ads"],
+      "features_premium": ["4 devices", "4K Ultra HD", "Full catalog + exclusives", "Offline downloads", "No ads", "Early access"],
+      "select": "Select plan",
+      "popular": "Most popular"
+    },
+    "payment": {
+      "title": "Complete subscription",
+      "plan": "Selected plan",
+      "card_number": "Card number",
+      "expiry": "Expiry",
+      "cvc": "CVC",
+      "name": "Name on card",
+      "pay": "Pay now",
+      "cancel": "Cancel",
+      "success": "Subscription activated successfully!",
+      "success_msg": "Welcome to StreamHub. You can now enjoy all the content.",
+      "close": "Close"
+    },
+    "footer": {
+      "rights": "All rights reserved.",
+      "about": "About",
+      "contact": "Contact",
+      "terms": "Terms",
+      "privacy": "Privacy"
+    },
+    "theme": {
+      "light": "Light mode",
+      "dark": "Dark mode"
+    }
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "movies": [
+    {
+      "id": 1,
+      "title": {
+        "es": "El Origen",
+        "en": "Inception"
+      },
+      "description": {
+        "es": "Un ladrón que roba secretos a través de los sueños debe realizar un último trabajo imposible.",
+        "en": "A thief who steals secrets through the use of dream-sharing technology is given the inverse task of planting an idea."
+      },
+      "genre": ["sci-fi", "thriller"],
+      "year": 2010,
+      "rating": 8.8,
+      "duration": "2h 28min",
+      "poster": "./assets/images/inception.png",
+      "type": "movie"
+    },
+    {
+      "id": 2,
+      "title": {
+        "es": "Interstellar",
+        "en": "Interstellar"
+      },
+      "description": {
+        "es": "Un equipo de exploradores viaja a través de un agujero de gusano en el espacio en un intento de asegurar la supervivencia de la humanidad.",
+        "en": "A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival."
+      },
+      "genre": ["sci-fi", "drama", "adventure"],
+      "year": 2014,
+      "rating": 8.6,
+      "duration": "2h 49min",
+      "poster": "./assets/images/interstellar.png",
+      "type": "movie"
+    },
+    {
+      "id": 3,
+      "title": {
+        "es": "El Caballero Oscuro",
+        "en": "The Dark Knight"
+      },
+      "description": {
+        "es": "Batman se enfrenta al Joker, un criminal caótico que siembra el caos en Gotham.",
+        "en": "When the menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman must accept one of the greatest psychological and physical tests."
+      },
+      "genre": ["action", "crime", "drama"],
+      "year": 2008,
+      "rating": 9.0,
+      "duration": "2h 32min",
+      "poster": "./assets/images/dark-knight.png",
+      "type": "movie"
+    },
+    {
+      "id": 4,
+      "title": {
+        "es": "Parásitos",
+        "en": "Parasite"
+      },
+      "description": {
+        "es": "Una familia pobre se infiltra en la vida de una familia rica con consecuencias inesperadas.",
+        "en": "Greed and class discrimination threaten the newly formed symbiotic relationship between the wealthy Park family and the destitute Kim clan."
+      },
+      "genre": ["thriller", "drama", "comedy"],
+      "year": 2019,
+      "rating": 8.5,
+      "duration": "2h 12min",
+      "poster": "./assets/images/parasite.png",
+      "type": "movie"
+    }
+  ],
+  "series": [
+    {
+      "id": 5,
+      "title": {
+        "es": "Breaking Bad",
+        "en": "Breaking Bad"
+      },
+      "description": {
+        "es": "Un profesor de química se convierte en fabricante de metanfetamina tras ser diagnosticado con cáncer.",
+        "en": "A high school chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine."
+      },
+      "genre": ["crime", "drama", "thriller"],
+      "year": 2008,
+      "rating": 9.5,
+      "seasons": 5,
+      "poster": "./assets/images/breaking-bad.png",
+      "type": "series"
+    },
+    {
+      "id": 6,
+      "title": {
+        "es": "Stranger Things",
+        "en": "Stranger Things"
+      },
+      "description": {
+        "es": "Un grupo de niños descubre secretos sobrenaturales en su pequeño pueblo.",
+        "en": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces."
+      },
+      "genre": ["sci-fi", "horror", "drama"],
+      "year": 2016,
+      "rating": 8.7,
+      "seasons": 4,
+      "poster": "./assets/images/stranger-things.png",
+      "type": "series"
+    },
+    {
+      "id": 7,
+      "title": {
+        "es": "The Crown",
+        "en": "The Crown"
+      },
+      "description": {
+        "es": "La historia de la reina Isabel II y los eventos políticos que han dado forma al siglo XX.",
+        "en": "Follows the political rivalries and romance of Queen Elizabeth II's reign and the events that shaped the second half of the twentieth century."
+      },
+      "genre": ["drama", "history", "biography"],
+      "year": 2016,
+      "rating": 8.6,
+      "seasons": 6,
+      "poster": "./assets/images/the-crown.png",
+      "type": "series"
+    }
+  ],
+  "games": [
+    {
+      "id": 8,
+      "title": {
+        "es": "Zelda: BOTW",
+        "en": "Zelda: BOTW"
+      },
+      "description": {
+        "es": "Explora un vasto mundo abierto lleno de aventuras y misterios en Hyrule.",
+        "en": "Explore a vast open world full of adventure and mystery in the kingdom of Hyrule."
+      },
+      "genre": ["adventure", "action", "rpg"],
+      "year": 2017,
+      "rating": 9.7,
+      "platform": ["Nintendo Switch", "Wii U"],
+      "poster": "./assets/images/zelda-botw.png",
+      "type": "game"
+    },
+    {
+      "id": 9,
+      "title": {
+        "es": "Elden Ring",
+        "en": "Elden Ring"
+      },
+      "description": {
+        "es": "Un juego de rol de acción en un mundo abierto creado por Hidetaka Miyazaki y George R.R. Martin.",
+        "en": "An action RPG set in a vast fantasy world created by Hidetaka Miyazaki and George R.R. Martin."
+      },
+      "genre": ["rpg", "action", "fantasy"],
+      "year": 2022,
+      "rating": 9.5,
+      "platform": ["PC", "PS5", "Xbox"],
+      "poster": "./assets/images/elden-ring.png",
+      "type": "game"
+    },
+    {
+      "id": 10,
+      "title": {
+        "es": "Red Dead Redemption 2",
+        "en": "Red Dead Redemption 2"
+      },
+      "description": {
+        "es": "La épica historia de Arthur Morgan y la banda de Van der Linde en el salvaje oeste.",
+        "en": "The epic tale of Arthur Morgan and the Van der Linde gang in the American West."
+      },
+      "genre": ["action", "adventure", "western"],
+      "year": 2018,
+      "rating": 9.7,
+      "platform": ["PC", "PS4", "Xbox"],
+      "poster": "./assets/images/rdr2.png",
+      "type": "game"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="StreamHub - Planes de suscripción">
+  <title>StreamHub | Precios</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎬</text></svg>">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <nav class="nav">
+        <a href="index.html" class="logo">
+          🎬 <span>StreamHub</span>
+        </a>
+
+        <ul class="nav-links">
+          <li><a href="index.html" data-i18n="nav.home">Inicio</a></li>
+          <li><a href="catalog.html" data-i18n="nav.catalog">Catálogo</a></li>
+          <li><a href="pricing.html" class="active" data-i18n="nav.pricing">Precios</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <select id="lang-select" class="lang-select" aria-label="Language">
+            <option value="es">ES</option>
+            <option value="en">EN</option>
+          </select>
+          <button id="theme-toggle" class="btn-icon" aria-label="Toggle theme">🌙</button>
+          <a href="pricing.html" class="btn btn-outline" data-i18n="nav.login">Iniciar sesión</a>
+          <a href="pricing.html" class="btn btn-primary" data-i18n="nav.subscribe">Suscribirse</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Pricing -->
+  <main>
+    <div class="container">
+      <div class="page-header text-center">
+        <h1 class="page-title" data-i18n="pricing.title">Elige tu plan</h1>
+        <p style="color: var(--text-secondary); max-width: 500px; margin: 0 auto;" data-i18n="pricing.subtitle">
+          Disfruta sin límites. Cancela en cualquier momento.
+        </p>
+      </div>
+
+      <div class="pricing-grid">
+        <!-- Basic -->
+        <div class="pricing-card">
+          <h3 class="plan-name" data-i18n="pricing.basic">Básico</h3>
+          <div class="plan-price">6,99€ <span data-i18n="pricing.monthly">al mes</span></div>
+          <ul class="plan-features">
+            <li data-i18n="pricing.features_basic.0">1 dispositivo</li>
+            <li data-i18n="pricing.features_basic.1">HD disponible</li>
+            <li data-i18n="pricing.features_basic.2">Catálogo completo</li>
+            <li data-i18n="pricing.features_basic.3">Sin anuncios</li>
+          </ul>
+          <button class="btn btn-outline" style="width:100%" data-plan="basic" data-price="6,99€ / mes" data-i18n="pricing.select">
+            Seleccionar plan
+          </button>
+        </div>
+
+        <!-- Standard (popular) -->
+        <div class="pricing-card popular">
+          <span class="popular-badge" data-i18n="pricing.popular">Más popular</span>
+          <h3 class="plan-name" data-i18n="pricing.standard">Estándar</h3>
+          <div class="plan-price">11,99€ <span data-i18n="pricing.monthly">al mes</span></div>
+          <ul class="plan-features">
+            <li data-i18n="pricing.features_standard.0">2 dispositivos</li>
+            <li data-i18n="pricing.features_standard.1">Full HD</li>
+            <li data-i18n="pricing.features_standard.2">Catálogo completo</li>
+            <li data-i18n="pricing.features_standard.3">Descargas offline</li>
+            <li data-i18n="pricing.features_standard.4">Sin anuncios</li>
+          </ul>
+          <button class="btn btn-primary" style="width:100%" data-plan="standard" data-price="11,99€ / mes" data-i18n="pricing.select">
+            Seleccionar plan
+          </button>
+        </div>
+
+        <!-- Premium -->
+        <div class="pricing-card">
+          <h3 class="plan-name" data-i18n="pricing.premium">Premium</h3>
+          <div class="plan-price">17,99€ <span data-i18n="pricing.monthly">al mes</span></div>
+          <ul class="plan-features">
+            <li data-i18n="pricing.features_premium.0">4 dispositivos</li>
+            <li data-i18n="pricing.features_premium.1">4K Ultra HD</li>
+            <li data-i18n="pricing.features_premium.2">Catálogo completo + exclusivos</li>
+            <li data-i18n="pricing.features_premium.3">Descargas offline</li>
+            <li data-i18n="pricing.features_premium.4">Sin anuncios</li>
+            <li data-i18n="pricing.features_premium.5">Acceso anticipado</li>
+          </ul>
+          <button class="btn btn-outline" style="width:100%" data-plan="premium" data-price="17,99€ / mes" data-i18n="pricing.select">
+            Seleccionar plan
+          </button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <div class="logo">🎬 <span>StreamHub</span></div>
+          <p data-i18n="home.hero_subtitle">Películas, series y videojuegos ilimitados.</p>
+        </div>
+        <div class="footer-links">
+          <div>
+            <h4 data-i18n="footer.about">Acerca de</h4>
+            <a href="#">StreamHub</a>
+            <a href="#" data-i18n="footer.contact">Contacto</a>
+          </div>
+          <div>
+            <h4 data-i18n="footer.terms">Términos</h4>
+            <a href="#" data-i18n="footer.terms">Términos</a>
+            <a href="#" data-i18n="footer.privacy">Privacidad</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; Aday Vicente Benítez. <span data-i18n="footer.rights">Todos los derechos reservados.</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/App.js"></script>
+</body>
+</html>
